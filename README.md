@@ -53,7 +53,7 @@ _here are some tools I've built to solve some of my own problems. I'm sharing th
 
 <p>
   <img src="cards/png/manic-spending-buddy.png" width="49%" alt="Manic Spending Buddy: I needed to stop making frivolous Amazon purchases">
-  <img src="cards/png/flur.png" width="49%" alt="Flur: I needed an affordable open-source are.na for my design taste">
+  <a href="https://collectwidely.codyh.xyz"><img src="cards/png/flur.png" width="49%" alt="Collect Widely: I needed an affordable open-source are.na for my design taste"></a>
 </p>
 <p><img src="cards/png/new-tab.png" width="100%" alt="Cody's New Tab: I needed my tabs organized against ADHD"></p>
 <p><img src="cards/png/dark-mode-anywhere.png" width="100%" alt="Dark Mode Anywhere: I needed dark mode on every site. covers 100% of the web."></p>

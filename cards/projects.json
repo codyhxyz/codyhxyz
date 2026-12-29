@@ -261,9 +261,11 @@
         },
         {
           "id": "flur",
-          "name": "Flur",
+          "name": "Collect Widely",
           "line": "I needed an affordable open-source are.na for my design taste",
-          "status": "dev",
+          "href": "https://collectwidely.codyh.xyz",
+          "site": "collectwidely.codyh.xyz",
+          "status": "live",
           "size": "half",
           "shot": "flur.jpg",
           "focus": "50% 30%",
