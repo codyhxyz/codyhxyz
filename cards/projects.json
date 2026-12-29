@@ -179,6 +179,21 @@
           "card": false
         },
         {
+          "id": "pomodoro",
+          "name": "Pomodoro Overlay",
+          "line": "I needed a timer that asks why when I quit early. free Mac app",
+          "href": "https://github.com/codyhxyz/pomodoro",
+          "status": "live",
+          "size": "full",
+          "shot": "pomodoro.jpg",
+          "focus": "50% 50%",
+          "theme": {
+            "bg": "#2a0d0a",
+            "ink": "#ffe9e2",
+            "acc": "#ff7a5c"
+          }
+        },
+        {
           "id": "logseq-inline",
           "name": "Logseq Inline",
           "line": "I wanted to follow linked notes without losing my place: nested, editable pages inline",

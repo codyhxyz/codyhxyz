@@ -44,7 +44,7 @@ _humans are augmenting themselves with bespoke software, to massive effect. ther
 _here are some tools I've built to solve some of my own problems. I'm sharing them below:_
 
 - **[pi-antigravity-hud](https://github.com/codyhxyz/pi-antigravity-hud)**: live color-coded 5-hour and weekly quota meters for Antigravity models in Pi.
-- **[Pomodoro](https://github.com/codyhxyz/pomodoro)**: a floating macOS timer that keeps your current task in view, and asks why when you quit early. [Download for Mac](https://github.com/codyhxyz/pomodoro/releases/latest/download/Pomodoro-Overlay.dmg).
+<p><a href="https://github.com/codyhxyz/pomodoro"><img src="cards/png/pomodoro.png" width="100%" alt="Pomodoro Overlay: I needed a timer that asks why when I quit early. free Mac app"></a></p>
 <p><a href="https://github.com/codyhxyz/logseq/tree/feat/inline-expansions"><img src="cards/png/logseq-inline.png" width="100%" alt="Logseq Inline: I wanted to follow linked notes without losing my place: nested, editable pages inline"></a></p>
 <p><a href="https://github.com/codyhxyz/playlist-search-extension"><img src="cards/png/playlist-search.png" width="100%" alt="YouTube Playlist Search: I needed to add videos to the right playlists, past YouTube's 200 cap"></a></p>
 <p><a href="https://github.com/codyhxyz/webpage-summarizer"><img src="cards/png/webpage-summarizer.png" width="100%" alt="Webpage Summarizer: I needed to quickly summarize only a chunk of the page's text"></a></p>
