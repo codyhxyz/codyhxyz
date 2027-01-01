@@ -4,7 +4,7 @@
 --> 
 # hi, i'm cody 🍋✨
 
-*why a lemon? on twitter I'm known as [lemonaut](https://twitter.com/lemonautzest).*
+*why a lemon? on twitter I'm known as [lemonaut](https://x.com/codyhxyz).*
 
 I follow the following core design principles. The list is subject to change and definitely incomplete:
 
@@ -86,7 +86,7 @@ _I've built pipelines that build pipelines. Here I'm sharing some tools I've bui
 
 - **🔌 claude plugins**: plugins are abstractions for cognitive heuristics. I'm enjoying open-sourcing the way I think. It's nice being prompted to explictly codify my heuristics, and evaluate their usefulness.
 - **🧠 augmenting my cognition**: [jump to projects ↓](#-cognitive-augmentation)
-- **🌱 open-sourcing myself**: currently in the process of making myself legible to the world. See my [Twitter](x.com/lemonautzest), GitHub (you're here!), and [Substack](lemonaut.substack.com) for more.
+- **🌱 open-sourcing myself**: currently in the process of making myself legible to the world. See my [Twitter](https://x.com/codyhxyz), GitHub (you're here!), and [Substack](https://lemonaut.substack.com) for more.
 
 ---
 
@@ -111,7 +111,7 @@ _I've built pipelines that build pipelines. Here I'm sharing some tools I've bui
 
 ## find me elsewhere
 
-- 🐦 twitter: [@lemonautzest](https://twitter.com/lemonautzest)
+- 🐦 twitter: [@codyhxyz](https://x.com/codyhxyz)
 - 🌐 site: [codyh.xyz](https://codyh.xyz)
 
 
